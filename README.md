@@ -9,6 +9,7 @@
 ### 💻 Teknolojik Yetkinlikler
 - **Programlama:** Python, C++, SQL
 - **Veri Bilimi:** Scikit-learn, Pandas, NumPy, Veri Görselleştirme
+- **Donanım & Gömülü Sistemler:** Arduino (Temel Seviye), Devre Tasarımı
 - **Araçlar:** Git, GitHub, VS Code
 
 ### 📈 GitHub İstatistiklerim
