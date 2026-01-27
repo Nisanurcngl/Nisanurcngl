@@ -12,8 +12,8 @@
 - **Araçlar:** Git, GitHub, VS Code
 
 ### 📈 GitHub İstatistiklerim
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=[KULLANICI-ADIN]&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=[KULLANICI-ADIN]&layout=compact&theme=radical)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nisanurcngl&show_icons=true&theme=radical)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Nisanurcngl&layout=compact&theme=radical)
 
 ### 📫 Bana Ulaşın
 - [LinkedIn](www.linkedin.com/in/nisa-nur-cıngıllı-67b259293)
