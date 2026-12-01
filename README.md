@@ -1,13 +1,13 @@
 👋 Selam, ben Nisa Nur Cıngıllı!
 
 🎓 Hakkımda
-- 🚀 **Yönetim Bilişim Sistemleri (MIS)** 3. sınıf öğrencisiyim.
-- 🤖 **Yapay Zeka**, **Makine Öğrenmesi** ve **Gömülü Sistemler** üzerine kendimi geliştiriyorum.
-- 🛠️ Şu an **C++** ve **Python** dillerine odaklanmış durumdayım.
+- 🚀 **Yönetim Bilişim Sistemleri (MIS)** 4. sınıf öğrencisiyim.
+- 🤖 **Yapay Zeka**, **Makine Öğrenmesi** üzerine kendimi geliştiriyorum.
+- 🛠️ Şu an **Python** diline odaklanmış durumdayım.
 - 🎯 Hedefim: Savunma sanayii ve AI entegreli projelerde yer almak.
 
 ### 💻 Teknolojik Yetkinlikler
-- **Programlama:** Python, C++, SQL
+- **Programlama:** Python, java, SQL
 - **Veri Bilimi:** Scikit-learn, Pandas, NumPy, Veri Görselleştirme
 - **Donanım & Gömülü Sistemler:** Arduino (Temel Seviye), Devre Tasarımı
 - **Araçlar:** Git, GitHub, VS Code
